@@ -1,0 +1,42 @@
+name: Bug report
+description: Something fails or behaves differently from the documentation
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Remove tokens, window titles, typed text, and personal data from everything you paste. Do not report vulnerabilities here.
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happened, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the smallest `execute` script that shows the problem, if there is one.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      value: |
+        - JUMP version (`jump --version`):
+        - Windows version:
+        - MCP client:
+        - Transport (stdio or HTTP):
+        - `JUMP_PROFILE`:
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or error output
+      render: text
